@@ -1,0 +1,336 @@
+[
+    {
+        "type": "Sedan",
+        "brand": "Toyota",
+        "model": "Camry 2013",
+        "image": "img/toyota-camry.png",
+        "quantity": 0,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Sedan",
+        "brand": "Toyota",
+        "model": "Crown 2013",
+        "image": "img/toyota-crown.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Sedan",
+        "brand": "Toyota",
+        "model": "Mirai 2024",
+        "image": "img/toyota-mirai.png",
+        "quantity": 3,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Sedan",
+        "brand": "Toyota",
+        "model": "Corolla 2025",
+        "image": "img/toyota-corolla.png",
+        "quantity": 0,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Sedan",
+        "brand": "Toyota",
+        "model": "Avalon 2022",
+        "image": "img/toyota-avalon.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Sedan",
+        "brand": "Volkswagen",
+        "model": "Arteon 2021",
+        "image": "img/vw-arteon.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Sedan",
+        "brand": "Volkswagen",
+        "model": "Jetta 2022",
+        "image": "img/vw-jetta.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Sedan",
+        "brand": "Volkswagen",
+        "model": "Passat 2022",
+        "image": "img/vw-passat.png",
+        "quantity": 0,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Sedan",
+        "brand": "BMW",
+        "model": "8 Series 2024",
+        "image": "img/bmw-eight.png",
+        "quantity": 0,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Sedan",
+        "brand": "BMW",
+        "model": "5 Series 2024",
+        "image": "img/bmw-five.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Sedan",
+        "brand": "BMW",
+        "model": "7 Series 2023",
+        "image": "img/bmw-seven.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Sedan",
+        "brand": "BMW",
+        "model": "2 Series 2023",
+        "image": "img/bmw-two.png",
+        "quantity": 0,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+
+    {
+        "type": "Wagon",
+        "brand": "Toyota",
+        "model": "Prius V 2013",
+        "image": "img/toyota-prius.png",
+        "quantity": 0,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Wagon",
+        "brand": "Toyota",
+        "model": "Matrix 2013",
+        "image": "img/toyota-matrix.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Wagon",
+        "brand": "Toyota",
+        "model": "Venza 2012",
+        "image": "img/toyota-venza.png",
+        "quantity": 0,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Wagon",
+        "brand": "Toyota",
+        "model": "Venza 2010",
+        "image": "img/toyota-venza-old.png",
+        "quantity": 0,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Wagon",
+        "brand": "Volkswagen",
+        "model": "Jetta SportWagen 2013",
+        "image": "img/vw-jetta-sw.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Wagon",
+        "brand": "Volkswagen",
+        "model": "Golf Alltrack 2019",
+        "image": "img/vw-alltrack.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Wagon",
+        "brand": "Volkswagen",
+        "model": "Golf SportWagen 2019",
+        "image": "img/vw-golf-sw.png",
+        "quantity": 0,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Wagon",
+        "brand": "BMW",
+        "model": "3 Series 2019",
+        "image": "img/bmw-three.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Wagon",
+        "brand": "BMW",
+        "model": "3 Series 2007",
+        "image": "img/bmw-three-old.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Van",
+        "brand": "Toyota",
+        "model": "Sienna 2024",
+        "image": "img/toyota-sienna.png",
+        "quantity": 0,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Van",
+        "brand": "Toyota",
+        "model": "Sienna 2013",
+        "image": "img/toyota-sienna-old.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Van",
+        "brand": "Toyota",
+        "model": "Sienna 2017",
+        "image": "img/toyota-sienna-2017.png",
+        "quantity": 0,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "Van",
+        "brand": "Volkswagen",
+        "model": "Eurovan 2003",
+        "image": "img/vw-eurovan.png",
+        "quantity": 3,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "SUV",
+        "brand": "Toyota",
+        "model": "RAV4 2024",
+        "image": "img/toyota-rav4.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "SUV",
+        "brand": "Toyota",
+        "model": "Grand Highlander 2024",
+        "image": "img/toyota-gh.png",
+        "quantity": 0,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "SUV",
+        "brand": "Toyota",
+        "model": "Corolla Cross 2024",
+        "image": "img/toyota-cc.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "SUV",
+        "brand": "Toyota",
+        "model": "Land Cruiser 2024",
+        "image": "img/toyota-lc.png",
+        "quantity": 0,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "SUV",
+        "brand": "Toyota",
+        "model": "Sequoia 2024",
+        "image": "img/toyota-sequoia.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "SUV",
+        "brand": "Volkswagen",
+        "model": "Taos 2024",
+        "image": "img/vw-taos.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "SUV",
+        "brand": "Volkswagen",
+        "model": "Atlas Cross Sport 2024",
+        "image": "img/vw-atlas.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "SUV",
+        "brand": "Volkswagen",
+        "model": "Tiguan 2024",
+        "image": "img/vw-tiguan.png",
+        "quantity": 0,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "SUV",
+        "brand": "Volkswagen",
+        "model": "ID.4 2024",
+        "image": "img/vw-id4.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "SUV",
+        "brand": "BMW",
+        "model": "X5 2025",
+        "image": "img/bmw-x5.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "SUV",
+        "brand": "BMW",
+        "model": "X6 2025",
+        "image": "img/bmw-x6.png",
+        "quantity": 2,
+        "price_per_day": 120,
+        "availability": "Yes"
+    },
+    {
+        "type": "SUV",
+        "brand": "BMW",
+        "model": "iX 2025",
+        "image": "img/bmw-ix.png",
+        "quantity": 0,
+        "price_per_day": 120,
+        "availability": "Yes"
+    }
+]
